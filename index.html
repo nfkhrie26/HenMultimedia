@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camera Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home-page">
+  <header>
+    <div class="container">
+      <div class="logo">Hen Multimedia</div>
+      
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="produk.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Capture the Moment</h2>
+      <p>Temukan berbagai pilihan kamera terbaik untuk mengabadikan setiap momen Anda.</p>
+      <a href="produk.html" class="btn">Lihat Katalog</a>
+    </div>
+  </section>
+
+<section class="products">
+  <div class="container">
+    <h3>Produk Unggulan</h3>
+    <div class="product-grid" id="productGridContainer"></div>
+  </div>
+</section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Hen Multimedia. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="ProductCard.js"></script>
+</body>
+<script lang="javascript">
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('nav-links');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('active');
+  });
+</script>
+</html>
